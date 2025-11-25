@@ -11,7 +11,8 @@ machine:
         vip:
           ip: 192.168.10.40
     nameservers:
-      - 192.168.10.25
+      - $patch: replace
+      - 192.168.10.91
     hostname: talos-mw2
   disks:
     - device: /dev/sdb
